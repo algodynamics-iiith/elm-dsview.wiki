@@ -1,0 +1,35 @@
+Welcome to the elm-dsview wiki!
+
+#+TITLE: API Spec for DSView 
+
+* Introduction
+  The document gives the implementation details about the DSView
+  Package (intended to be used for algodynamics experiments
+  development). The actual implementation may be different due to improvements suggested by developers.
+
+* Project Structure
+  1. Array (Module)
+     1. ElementView (SubModules)
+	1. layout : List (Attributes) -> Array a
+	2. draw : List Attribute -> List (Attribute (DrawConfig n e
+           msg)) -> Graph n e -> Html msg
+	3. StandardDrawers
+	   1. Attributes
+     2. BoundaryView
+     3. BarView
+
+* Array
+
+** ElementView
+
+*** layout Attributes
+    1. dir : Direction
+    2. widthDict : Dict NodeId Float
+    3. heightDict : Dict NodeId Float
+    4. width : Float
+    5. height : Float
+    6. elementSep : Float
+    7. marginX : Float
+    8. marginY : Float
+
+
